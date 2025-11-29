@@ -1,5 +1,5 @@
 /*
-Date: 11/16/25
+Date: 11/28/25
 File Name: styles.css
 */
 
@@ -86,7 +86,7 @@ main {
 }
 
 .tel-link {
-	background-color: #3e2b18;
+	background-color: #83cecf;
 	padding: 2%;
 	margin: 0 auto;
 	width: 80%;
@@ -98,6 +98,7 @@ main {
 	color: #fff;
 	text-decoration: none;
 	font-size: 1.5em;
+	font-weight: bold;
 	display: block;
 }
 
@@ -107,12 +108,13 @@ main {
 
 .action {
 	font-size: 1.35em;
-	color: #e9953e;
+	color: #83cecf;
 	font-weight: bold;
 }
 
 .round {
-	display: none;
+	display: block;
+	border-radius: 8px;
 }
 
 .description {
@@ -139,7 +141,7 @@ main {
 }
 
 #contact .contact-email-link {
-	color: #e9953e;
+	color: #83cecf;
 	text-decoration: none;
 }
 
@@ -221,11 +223,6 @@ footer p a {
 		height: 450px;
 	}
 
-	.round {
-		display: block;
-		border-radius: 8px;
-	}
-
 	.description {
 		display: block;
 		max-width: 80%;
@@ -294,11 +291,23 @@ footer p a {
 }
 
 /* Media Query for Large Desktop Viewports */
-@media screen and (min-width: 1921px) {
+@media screen and (min-width: 1441px) {
 
 	#container {
 		width: 1920px;
 		margin: 0 auto;
+	}
+
+	main h1 {
+		text-align: center;
+	}
+
+	main h2 {
+		text-align: center;
+	}
+
+	img {
+		margin: auto;
 	}
 
 }
